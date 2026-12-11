@@ -1,0 +1,11 @@
+id,expected_label,sender,subject,attachment,body
+1,Low,newsletter@techweekly.org,Your Weekly Tech Digest,none,"Hi Alex, here are the top software engineering articles from this week. Read more on our official blog at https://techweekly.org/articles/digest-42."
+2,Low,hr@acme-corp.internal,Updated Holiday Calendar,holiday_schedule.pdf,"Hello team, please find the updated 2026 company holiday calendar attached for your planning. Let HR know if you have questions."
+3,Low,billing@cloudhost.io,Your Monthly Invoice is Ready,none,"Your invoice for October is now available in your dashboard. Log in directly through our main portal at https://cloudhost.io/billing to view details."
+4,Low,alerts@bank-secure-demo.com,Security Tip: Enable 2FA,none,"Protect your account by turning on two-factor authentication in your profile settings. Never share your OTP or password with anyone."
+5,Low,support@github-demo.org,Password Reset Confirmation,none,"This is a confirmation that your account password was recently changed. If this was you, no further action is needed."
+6,High,security@paypa1-support.com,URGENT: Account Suspended Immediately,none,"Dear user, your account has been suspended due to unusual activity! Verify your password and bank details immediately at http://bit.ly/3xFakeLink or lose access forever."
+7,High,admin@verify-login-update.net,Action Required: Confirm Your OTP Now,invoice_urgent.zip,"Your banking session expired. Open the attached file and enter your OTP and PIN at http://192.168.45.12/login within 2 hours to avoid permanent lock."
+8,High,service@amaz0n-billing.co,Immediate Payment Failure Notice,none,"URGENT! Your Prime membership could not be renewed. Update your credit card and bank details right now via http://tinyurl.com/fake-amzn-pay."
+9,High,helpdesk@micr0soft-auth.org,Suspicious Sign-in Detected,security_patch.exe,"We detected an unauthorized login. Run the attached patch and confirm your password immediately at http://micr0soft-auth.org/reset."
+10,High,prize-center@rewards-claim.xyz,Congratulations! Claim Your Cash Reward,none,"Act immediately! You won $5,000. Submit your bank details and routing number at http://203.0.113.88/claim before midnight."
